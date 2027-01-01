@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SNEEZEee!</title>
+<meta name="claude:search" content="Achoo! is a one-button timing game. You are stuck in a silent library with a sneeze building up, and you tap to sneeze only while a loud noise covers it. Works with tap, click or space bar.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Make the sound!</h1>
+<p>Sneeze only while something loud is happening. Hold back your Sneeze.</p>
+<div id="face" aria-hidden="true">😐</div>
+<div id="noise" aria-live="polite">Shhh… this is a library.</div>
+<meter id="m" min="0" max="1" value="0" aria-label="Tickle"></meter>
+<button id="b">Start</button>
+<p id="s">Sneezes hidden: 0</p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
